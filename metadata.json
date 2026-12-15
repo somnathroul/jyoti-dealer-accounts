@@ -1,0 +1,6 @@
+{
+  "name": "JYOTI Dealer Accounts",
+  "description": "Professional dealer, supplier, purchase, and payment ledger application for JYOTI Kitchen and Home Appliances.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
